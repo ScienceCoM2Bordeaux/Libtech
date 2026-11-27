@@ -4,3 +4,5 @@ TACHES RESTANTES
 - Evaluer si la recherche doit etre disponible sur toutes les pages. Elle fonctionne actuellement sur l'accueil et le catalogue.
 - Mettre a jour la base de donnees.
 - Eventuellement revoir le style du bouton de retour en haut : https://www.linuxtricks.fr/wiki/html-js-css-creer-un-bouton-vers-le-haut-sur-son-site
+
+- TEST
