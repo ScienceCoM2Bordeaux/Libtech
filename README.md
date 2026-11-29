@@ -15,8 +15,7 @@ Il définit :
  - les emplacements où seront injectés les contenus dynamiques,
  - les liens internes de navigation via les ancres #/….
 
- -Lignes 1–2 — Déclaration du document : HTML5 et langue française,
- 
+ -Lignes 1–2 — Déclaration du document : HTML5 et langue française,<br>
  -Lignes 5–13 — <head> : informations invisibles : encodage (6), adaptation mobile (7), titre de l'onglet (8), description (9), icône (10), feuille de style style.css?v= (11), bibliothèque PapaParse (12),
  
  -Ligne 16 — <body id="top"> : l'identifiant top est la cible du lien « Retour haut ».
