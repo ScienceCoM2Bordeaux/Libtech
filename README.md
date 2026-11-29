@@ -16,35 +16,31 @@ Il définit :
  - les liens internes de navigation via les ancres #/….
 
  -Lignes 1–2 — Déclaration du document : HTML5 et langue française,<br>
- -Lignes 5–13 — <head> : informations invisibles : encodage (6), adaptation mobile (7), titre de l'onglet (8), description (9), icône (10), feuille de style style.css?v= (11), bibliothèque PapaParse (12),
- 
- -Ligne 16 — <body id="top"> : l'identifiant top est la cible du lien « Retour haut ».
- 
- -Lignes 17–107 — <header> : en-tête visible sur toutes les pages.
- 
- -Ligne 18 — .wrap : conteneur qui centre le contenu de l'en-tête.
- 
- -Lignes 19–23 — Logo .brand : image et nom, lien vers l'accueil (#/).
- -Lignes 25–31 — Menu nav.topnav : liens vers les pages (#/…). data-nav sert à surligner la page active, data-i18n donne la clé de traduction.
- -Ligne 34 — .spacer : espace flexible qui pousse la barre d'outils à droite.
- -Lignes 37–105 — .toolbar : barre d'outils : langue et accessibilité.
- -Lignes 38–44 — Sélecteur de langue #lang : Français / English, lu par app.js.
- -Lignes 46–105 — Menu d'accessibilité : bouton #accessibilityToggle (47–50) et panneau #accessibilityPanel (51–105).
- -Lignes 53–63 — Réglage « taille du texte » : menu #font (56–60 : A, A+, A++) et bouton #resetAccessibility (61) qui remet tout par défaut.
- -Lignes 65–71 — Réglage « mode nuit » : bouton #themeToggle (67–70).
- -Lignes 73–101 — Lecture vocale : boutons « lire la sélection » #speakSelection (76), « lire la page » #speakPage (78), « stop » #stopSpeech (80) ; choix de la voix #speechVoice (85) ; vitesse .speech-rate (93–97) ; message d'état #speechStatus (101).
- -Lignes 110–112 — <main> : contient #page, la zone vide remplie par app.js.
- -Lignes 115–145 — <footer> : deux colonnes : « Ressources » (titre ligne 119 : mentions légales, confidentialité) et « Plan du site » (titre ligne 136).
- -Ligne 148 — Bandeau du bas : mention © 2026 LibTech — Université de Bordeaux.
- -Ligne 151 — Lien « Retour haut » : .footer-top-link, bouton flottant affiché après défilement.
- -Lignes 156–174 — Template view-home : accueil : zone d'illustration (158), bloc de description .home-description (161), formulaire #homeSearchForm avec le champ #homeSearchInput (166–167).
- -Lignes 177–227 — Template view-contact : page Contact : formulaire #contactForm (187), menu « sujet » (200).
- -Lignes 230–265 — Template view-submit : page Soumettre : formulaire #soumettreForm (240), fenêtre de remerciement #soumettreModal (258).
- -Lignes 268–314 — Template view-about : À propos : mission, vision, équipe et collaboration, équipe actuelle (promotion 2026–2027), encadrement, équipes précédentes.
- -Lignes 317–325 — Template view-site-map : plan du site.
- -Lignes 328–355 — Template view-legal : mentions légales.
- -Lignes 358–394 — Template view-privacy : politiques de confidentialité.
- -Ligne 395 — <script src="app.js?v=…"> : charge la logique du site, en dernier pour que la page existe déjà.
+ -Lignes 5–13 — <head> : informations invisibles : encodage (6), adaptation mobile (7), titre de l'onglet (8), description (9), icône (10), feuille de style style.css?v= (11), bibliothèque PapaParse (12),<br>
+ -Ligne 16 — <body id="top"> : l'identifiant top est la cible du lien « Retour haut ».<br>
+ -Lignes 17–107 — <header> : en-tête visible sur toutes les pages.<br>
+ -Ligne 18 — .wrap : conteneur qui centre le contenu de l'en-tête.<br>
+ -Lignes 19–23 — Logo .brand : image et nom, lien vers l'accueil (#/).<br>
+ -Lignes 25–31 — Menu nav.topnav : liens vers les pages (#/…). data-nav sert à surligner la page active, data-i18n donne la clé de traduction.<br>
+ -Ligne 34 — .spacer : espace flexible qui pousse la barre d'outils à droite.<br>
+ -Lignes 37–105 — .toolbar : barre d'outils : langue et accessibilité.<br>
+ -Lignes 38–44 — Sélecteur de langue #lang : Français / English, lu par app.js.<br>
+ -Lignes 46–105 — Menu d'accessibilité : bouton #accessibilityToggle (47–50) et panneau #accessibilityPanel (51–105).<br>
+ -Lignes 53–63 — Réglage « taille du texte » : menu #font (56–60 : A, A+, A++) et bouton #resetAccessibility (61) qui remet tout par défaut.<br>
+ -Lignes 65–71 — Réglage « mode nuit » : bouton #themeToggle (67–70).<br>
+ -Lignes 73–101 — Lecture vocale : boutons « lire la sélection » #speakSelection (76), « lire la page » #speakPage (78), « stop » #stopSpeech (80) ; choix de la voix #speechVoice (85) ; vitesse .speech-rate (93–97) ; message d'état #speechStatus (101).<br>
+ -Lignes 110–112 — <main> : contient #page, la zone vide remplie par app.js.<br>
+ -Lignes 115–145 — <footer> : deux colonnes : « Ressources » (titre ligne 119 : mentions légales, confidentialité) et « Plan du site » (titre ligne 136).<br>
+ -Ligne 148 — Bandeau du bas : mention © 2026 LibTech — Université de Bordeaux.<br>
+ -Ligne 151 — Lien « Retour haut » : .footer-top-link, bouton flottant affiché après défilement.<br>
+ -Lignes 156–174 — Template view-home : accueil : zone d'illustration (158), bloc de description .home-description (161), formulaire #homeSearchForm avec le champ #homeSearchInput (166–167).<br>
+ -Lignes 177–227 — Template view-contact : page Contact : formulaire #contactForm (187), menu « sujet » (200).<br>
+ -Lignes 230–265 — Template view-submit : page Soumettre : formulaire #soumettreForm (240), fenêtre de remerciement #soumettreModal (258).<br>
+ -Lignes 268–314 — Template view-about : À propos : mission, vision, équipe et collaboration, équipe actuelle (promotion 2026–2027), encadrement, équipes précédentes.<br>
+ -Lignes 317–325 — Template view-site-map : plan du site.<br>
+ -Lignes 328–355 — Template view-legal : mentions légales.<br>
+ -Lignes 358–394 — Template view-privacy : politiques de confidentialité.<br>
+ -Ligne 395 — <script src="app.js?v=…"> : charge la logique du site, en dernier pour que la page existe déjà.<br>
 
 
 ## style.css – Mise en forme et présentation
