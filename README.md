@@ -17,9 +17,13 @@ Il définit :
 
  -Lignes 1–2 — Déclaration du document : HTML5 et langue française,
  -Lignes 5–13 — <head> : informations invisibles : encodage (6), adaptation mobile (7), titre de l'onglet (8), description (9), icône (10), feuille de style style.css?v= (11), bibliothèque PapaParse (12),
+ 
  -Ligne 16 — <body id="top"> : l'identifiant top est la cible du lien « Retour haut ».
+ 
  -Lignes 17–107 — <header> : en-tête visible sur toutes les pages.
+ 
  -Ligne 18 — .wrap : conteneur qui centre le contenu de l'en-tête.
+ 
  -Lignes 19–23 — Logo .brand : image et nom, lien vers l'accueil (#/).
  -Lignes 25–31 — Menu nav.topnav : liens vers les pages (#/…). data-nav sert à surligner la page active, data-i18n donne la clé de traduction.
  -Ligne 34 — .spacer : espace flexible qui pousse la barre d'outils à droite.
